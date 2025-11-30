@@ -1,0 +1,6 @@
+@TabaccoShopCatalog_HostAddress = http://localhost:5012
+
+GET {{TabaccoShopCatalog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
